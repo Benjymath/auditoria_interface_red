@@ -1,0 +1,34 @@
+﻿# DATOS SENSIBLES - NUNCA SUBIR
+credenciales.yaml
+credenciales.yaml.bak
+switches.txt
+.env
+*.pem
+*.key
+
+# GENERADOS
+*.xlsx
+~$*.xlsx
+logs/
+*.log
+resultados/
+
+# PYTHON
+__pycache__/
+*.py[cod]
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# PROYECTO
+test_*.py
+debug_*.py
+diagnostico_*.py
+*.bak
+
+# EXCEPCIONES (SÍ SUBIR)
+!credenciales.example.yaml
+!switches.example.txt
